@@ -641,9 +641,9 @@ const pages = {
             <label>How Can We Help You?
               <span class="contact-live-select">
                 <select name="topic">
-                  <option value="Enquires">Enquires</option>
-                  <option value="Issues">Issues</option>
-                  <option value="Whistle Blowing">Whistle Blowing</option>
+                  <option value="Product and Supply Enquiry">Product and Supply Enquiry</option>
+                  <option value="Commercial Partnership">Commercial Partnership</option>
+                  <option value="Safety, Quality and Compliance">Safety, Quality and Compliance</option>
                 </select>
               </span>
             </label>
@@ -661,6 +661,7 @@ const pages = {
         <article class="contact-live-detail contact-live-inquiries">
           <h2>General Inquiries</h2>
           <p>Call: <a href="tel:+447446330912">+447446330912</a></p>
+          <p>Email: <a href="mailto:info@dangotes.org">info@dangotes.org</a></p>
         </article>
         <article class="contact-live-detail contact-live-address">
           <h2>Plant Address:</h2>
